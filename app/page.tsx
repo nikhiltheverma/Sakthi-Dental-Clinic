@@ -51,7 +51,7 @@ export default function HomePage() {
             </div>
             <div className="relative">
               <img
-                src="/banner-img-1.jpg"
+                src="/Banner-Img-1.jpg"
                 alt="Modern dental clinic interior"
                 className="rounded-lg shadow-2xl w-full h-auto"
               />
